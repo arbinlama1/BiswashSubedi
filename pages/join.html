@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Join Us</title>
+  <link rel="icon" href="../images/favicon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+  <h1>Student Web Development Club</h1>
+  <div id="nav-container"></div>
+
+
+</header>
+
+<main>
+  <h2>Join the Club</h2>
+  <p>
+    Become a member of the Student Web Development Club and enhance your
+    skills in HTML, CSS, and JavaScript through hands-on projects,
+    workshops, and collaboration.
+  </p>
+
+  <form>
+    <label for="fullname">Full Name</label><br>
+    <input type="text" id="fullname" name="fullname" placeholder="Your full name" required><br><br>
+
+    <label for="email">Email Address</label><br>
+    <input type="email" id="email" name="email" placeholder="Your email address" required><br><br>
+
+    <label for="department">Department / Course</label><br>
+    <input type="text" id="department" name="department" placeholder="Your department or course" required><br><br>
+
+    <label for="interest">Area of Interest</label><br>
+    <select id="interest" name="interest" required>
+      <option value="">-- Select --</option>
+      <option value="frontend">Frontend Development</option>
+      <option value="backend">Backend Development</option>
+      <option value="fullstack">Full Stack Development</option>
+      <option value="uiux">UI/UX Design</option>
+    </select><br><br>
+
+    <button type="submit">Join Now</button>
+  </form>
+</main>
+
+<footer>
+  <p>© 2025 Student Web Development Club</p>
+</footer>
+
+<script src="../js/nav.js"></script>
+<!-- Chatbot Button -->
+<div id="chatbot-toggle">💬</div>
+
+<!-- Chatbot Box -->
+<div id="chatbot">
+  <div id="chatbot-header">Chat with us ✨</div>
+
+  <div id="chatbot-messages"></div>
+
+  <div id="chatbot-input">
+    <input type="text" id="user-input" placeholder="Type a message..." />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<!-- Chatbot JS -->
+<script src="../js/chatbot.js"></script>
+<link rel="stylesheet" href="../css/chatbot.css">
+
+
+</body>
+</html>

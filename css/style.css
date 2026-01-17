@@ -1,0 +1,160 @@
+ /* Global Styles */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.7;
+    background-color: #f5f7fb;
+    color: #333;
+}
+
+/* Header & Navigation */
+   
+
+/* Header & Navigation */
+header {
+    background: linear-gradient(135deg, #4f91d3, #6bb7f5);
+    color: #ffffff;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Icons inside nav */
+nav a i {
+    margin-right: 6px;
+    font-size: 14px;
+    color: #cbe9b2;
+}
+
+/* Hover effect */
+nav a:hover i {
+    transform: scale(1.2);
+}
+
+   /* Main Content */
+
+main {
+    padding: 30px;
+}
+
+section {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+   /* Headings */
+
+h2 {
+    color: #4f91d3;
+    margin-top: 0;
+}
+
+h3 {
+    color: #333;
+}
+
+  /* Images */
+.hero-img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+ /* Forms */
+form {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #4f91d3;
+}
+
+/* Buttons */
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #4f91d3;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3b73b5;
+}
+
+/* Footer*/
+footer {
+    background-color: #1f2a38;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* n */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: rgb(248, 248, 248);
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 16px;
+    font-weight: 500;
+}
+/* Icons */
+nav i {
+    color: #0b0a0a;
+    margin-right: 6px;
+    font-size: 14px;
+}
